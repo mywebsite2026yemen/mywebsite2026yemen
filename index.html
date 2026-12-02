@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="الموقع الشخصي والأكاديمي لبثينه الحاكم في مجال تكنولوجيا المعلومات">
+<title>بثينه الحاكم | تكنولوجيا المعلومات</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap');
+:root{--bg:#071426;--bg2:#0b1d34;--panel:#102640;--panel2:#132e4c;--text:#edf6ff;--muted:#a9bbcf;--cyan:#42d6df;--blue:#5597ff;--line:#24415f;--white:#fff;--shadow:0 18px 55px #0005}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--text);font-family:'Cairo',Tahoma,sans-serif;line-height:1.9}a{color:inherit;text-decoration:none}button{font:inherit}.container{width:min(1180px,calc(100% - 38px));margin:auto}
+header{position:sticky;top:0;z-index:50;background:#071426ed;backdrop-filter:blur(14px);border-bottom:1px solid #ffffff13}.nav{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px;font-size:19px;font-weight:900}.brand-mark{width:43px;height:43px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(135deg,var(--blue),var(--cyan));color:#061629;font-weight:900;box-shadow:0 7px 25px #42d6df35}.brand span:last-child{color:var(--cyan)}.navlinks{display:flex;gap:22px;align-items:center;list-style:none;padding:0;margin:0}.navlinks a{font-size:13px;color:#d1e0ef;transition:.2s}.navlinks a:hover,.navlinks a.active{color:var(--cyan)}.navbtn{display:none;border:1px solid var(--line);background:var(--panel);color:white;border-radius:10px;padding:5px 12px;font-size:23px}
+.hero{position:relative;overflow:hidden;background:radial-gradient(ellipse at 80% 10%,#155a78 0,transparent 38%),radial-gradient(ellipse at 10% 90%,#173f7b 0,transparent 42%),linear-gradient(130deg,#071426,#0b2340);padding:92px 0 88px}.hero:before,.hero:after{content:"";position:absolute;border:1px solid #54dce322;border-radius:50%;width:520px;height:520px;left:-220px;top:-210px}.hero:after{width:680px;height:680px;left:-300px;top:-290px}.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:60px}.tag{display:inline-flex;align-items:center;gap:8px;color:var(--cyan);font-size:13px;font-weight:800;background:#42d6df12;border:1px solid #42d6df35;border-radius:30px;padding:6px 14px}.hero h1{font-size:clamp(38px,6vw,68px);line-height:1.3;margin:20px 0 8px;font-weight:900}.hero h1 em{font-style:normal;color:var(--cyan)}.hero h2{font-size:21px;color:#c9dcf0;margin:0 0 18px;font-weight:600}.hero p{max-width:650px;color:var(--muted);font-size:16px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:11px;padding:12px 22px;font-size:14px;font-weight:800;transition:.22s;border:1px solid transparent}.btn:hover{transform:translateY(-3px)}.primary{background:linear-gradient(110deg,var(--blue),var(--cyan));color:#061629;box-shadow:0 10px 28px #42d6df25}.ghost{border-color:#7191b355;color:#eaf5ff;background:#ffffff08}.hero-visual{min-height:360px;display:grid;place-items:center;position:relative}.core{width:210px;height:210px;border-radius:45px;display:grid;place-items:center;background:linear-gradient(145deg,#1b5683,#102c4b);border:1px solid #70e9f077;box-shadow:0 0 0 18px #42d6df0a,0 0 75px #42d6df33;transform:rotate(-8deg);font-size:58px;font-weight:900;color:var(--cyan)}.orbit{position:absolute;width:330px;height:210px;border:1px solid #56dbe755;border-radius:50%;transform:rotate(35deg)}.orbit.two{width:360px;height:240px;transform:rotate(-38deg);border-color:#619bff55}.float{position:absolute;padding:11px 16px;border-radius:13px;background:#102b48;border:1px solid #4d789a;color:#dffcff;font-size:13px;font-weight:800;box-shadow:var(--shadow)}.f1{top:32px;right:4%}.f2{bottom:38px;right:8%}.f3{top:70px;left:2%}.f4{bottom:45px;left:1%}
+.section{padding:86px 0}.soft{background:var(--bg2)}.section-head{text-align:center;max-width:760px;margin:0 auto 42px}.eyebrow{font-size:12px;color:var(--cyan);font-weight:900;letter-spacing:1px}.section-head h2,.split h2{font-size:clamp(27px,4vw,39px);line-height:1.4;margin:8px 0 12px}.section-head p,.muted{color:var(--muted);margin:0}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:stretch}.glass{background:linear-gradient(145deg,#112b47,#0d2037);border:1px solid var(--line);border-radius:20px;padding:30px;box-shadow:var(--shadow)}.glass h3{margin:0 0 12px;color:#f4fbff;font-size:20px}.glass p{color:var(--muted);margin:0}.facts{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:20px}.fact{padding:15px;border-radius:13px;background:#ffffff08;border:1px solid #ffffff12}.fact strong{display:block;color:var(--cyan);font-size:14px}.fact span{font-size:12px;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{position:relative;padding:25px;border-radius:17px;background:linear-gradient(145deg,#112b47,#0b1e34);border:1px solid var(--line);transition:.25s;overflow:hidden}.card:after{content:"";position:absolute;width:100px;height:100px;border-radius:50%;background:#42d6df0a;left:-35px;bottom:-45px}.card:hover{transform:translateY(-6px);border-color:#42d6df88;box-shadow:var(--shadow)}.ico{width:52px;height:52px;display:grid;place-items:center;border-radius:15px;background:#42d6df15;color:var(--cyan);font-size:25px;margin-bottom:15px}.card h3{margin:0 0 8px;font-size:18px}.card p{color:var(--muted);font-size:13px;margin:0}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}.visual-box{min-height:320px;border-radius:22px;display:grid;place-items:center;position:relative;overflow:hidden;background:radial-gradient(circle at 50% 45%,#1b7191,#102c4c 65%);border:1px solid #3e829b55}.visual-box .big{font-size:68px;font-weight:900;color:#7cebf0;text-shadow:0 0 35px #42d6df66}.visual-chip{position:absolute;padding:9px 13px;background:#071c32;border:1px solid #52c7d777;border-radius:10px;color:#d8faff;font-size:12px}.vc1{top:30px;right:28px}.vc2{bottom:32px;left:30px}.vc3{top:38px;left:35px}.list{padding:0;margin:18px 0 0;list-style:none}.list li{padding:8px 27px 8px 0;position:relative;color:#c5d5e6;font-size:14px}.list li:before{content:"✓";position:absolute;right:0;color:var(--cyan);font-weight:900}
+.skills{display:grid;grid-template-columns:1fr 1fr;gap:18px}.skill{background:#102640;border:1px solid var(--line);border-radius:14px;padding:17px 19px}.skill-top{display:flex;justify-content:space-between;gap:10px;font-weight:700;font-size:14px}.skill-top span:last-child{color:var(--cyan);font-size:12px}.bar{height:8px;border-radius:20px;background:#263d57;margin-top:12px;overflow:hidden}.bar i{display:block;height:100%;width:var(--level,70%);border-radius:20px;background:linear-gradient(90deg,var(--blue),var(--cyan))}
+.timeline{max-width:850px;margin:auto;position:relative}.timeline:before{content:"";position:absolute;right:10px;top:8px;bottom:8px;width:2px;background:#2d5573}.time-item{position:relative;padding:0 42px 28px 0}.time-item:before{content:"";position:absolute;right:2px;top:9px;width:18px;height:18px;border-radius:50%;background:var(--cyan);box-shadow:0 0 0 5px #42d6df20}.time-card{padding:22px 24px;border:1px solid var(--line);background:#102640;border-radius:15px}.time-card h3{margin:0 0 4px;font-size:17px}.time-card p{margin:0;color:var(--muted);font-size:13px}.time-card small{display:inline-block;color:var(--cyan);margin-bottom:6px}
+.cv-banner{background:linear-gradient(120deg,#123c61,#0e6b7b);padding:34px;border-radius:22px;display:flex;justify-content:space-between;align-items:center;gap:25px;margin-bottom:25px}.cv-banner h3{font-size:24px;margin:0}.cv-banner p{margin:4px 0 0;color:#d0e9ef}.cv-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.cv-item{padding:22px;border:1px solid var(--line);background:#102640;border-radius:15px}.cv-item h3{color:var(--cyan);font-size:16px;margin:0 0 12px}.cv-item p{margin:5px 0;color:#c6d6e6;font-size:13px}.placeholder{color:#8fa9c1!important;border-bottom:1px dashed #54708c;padding-bottom:2px}
+.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.project{padding:24px;background:#102640;border:1px solid var(--line);border-radius:16px}.project h3{margin:0 0 8px}.project p{margin:0;color:var(--muted);font-size:13px}.project-tag{display:inline-block;margin-top:14px;color:var(--cyan);background:#42d6df12;border-radius:20px;padding:4px 11px;font-size:11px}
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.contact{padding:20px;background:#102640;border:1px solid var(--line);border-radius:14px;text-align:center}.contact strong{display:block;color:var(--cyan);font-size:13px}.contact span{font-size:13px;color:var(--muted);overflow-wrap:anywhere}
+footer{padding:25px 0;background:#050e1b;border-top:1px solid #ffffff12;color:#93a9c0;font-size:12px}.foot{display:flex;justify-content:space-between;gap:15px;align-items:center;flex-wrap:wrap}.to-top{position:fixed;bottom:20px;left:20px;width:45px;height:45px;border:0;border-radius:14px;background:var(--cyan);color:#061629;font-size:22px;font-weight:900;cursor:pointer;opacity:0;pointer-events:none;transition:.2s;box-shadow:var(--shadow)}.to-top.show{opacity:1;pointer-events:auto}
+@media(max-width:900px){.navlinks{gap:12px}.navlinks a{font-size:11px}.hero-grid{gap:20px}.cards{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:700px){.navbtn{display:block}.navlinks{display:none;position:absolute;top:78px;right:0;left:0;background:#071426;padding:18px 25px 24px;flex-direction:column;align-items:stretch;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.navlinks a{font-size:14px}.hero{padding:65px 0}.hero-grid,.about-grid,.split,.cv-grid{grid-template-columns:1fr}.hero-visual{min-height:270px;order:-1}.core{width:155px;height:155px;font-size:45px}.orbit{width:260px;height:165px}.orbit.two{width:280px;height:185px}.float{font-size:11px}.section{padding:65px 0}.cards{grid-template-columns:1fr 1fr}.skills{grid-template-columns:1fr}.contact-grid{grid-template-columns:1fr}.cv-banner{align-items:flex-start;flex-direction:column}.visual-box{min-height:240px}}
+@media(max-width:480px){.container{width:calc(100% - 28px)}.cards,.projects{grid-template-columns:1fr}.hero h1{font-size:38px}.hero h2{font-size:17px}.facts{grid-template-columns:1fr 1fr}.glass{padding:22px}.section-head{margin-bottom:30px}.cv-banner{padding:24px}}
+@media print{header,.actions,.to-top{display:none!important}body{background:#fff;color:#111}.hero,.soft,footer{background:#fff!important;color:#111}.hero p,.muted,.card p,.time-card p{color:#333}.section{padding:25px 0}.glass,.card,.time-card,.cv-item,.project,.contact{break-inside:avoid;background:#fff;color:#111;border:1px solid #bbb;box-shadow:none}.hero h1,.section-head h2,.split h2{color:#111}.hero h1 em{color:#111}}
+</style>
+</head>
+<body>
+<header>
+  <nav class="nav container">
+    <a class="brand" href="#home"><span class="brand-mark">BH</span><span>بثينه <span>الحاكم</span></span></a>
+    <button class="navbtn" id="navBtn" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+    <ul class="navlinks" id="navLinks">
+      <li><a href="#home">الرئيسية</a></li><li><a href="#about">نبذة أكاديمية</a></li><li><a href="#fields">مجالات التقنية</a></li><li><a href="#skills">المهارات</a></li><li><a href="#education">التعليم</a></li><li><a href="#cv">السيرة الذاتية</a></li><li><a href="#projects">المشاريع</a></li><li><a href="#contact">التواصل</a></li>
+    </ul>
+  </nav>
+</header>
+<main>
+<section class="hero" id="home">
+ <div class="container hero-grid">
+  <div>
+   <span class="tag">✦ الملف الأكاديمي والتقني</span>
+   <h1>بثينه <em>الحاكم</em></h1>
+   <h2>طالبة مهتمة بتكنولوجيا المعلومات والأنظمة الرقمية</h2>
+   <p>مرحبًا بكم في موقعي الأكاديمي المتخصص في تكنولوجيا المعلومات. مساحة تجمع التعريف بالمجال، والمعارف التقنية، والمهارات، والمؤهلات والمشاريع الجامعية في موقع واحد.</p>
+   <div class="actions"><a class="btn primary" href="#cv">استعراض السيرة الذاتية ↓</a><a class="btn ghost" href="#fields">اكتشاف مجالات التقنية</a><button class="btn ghost" id="printBtn" type="button">طباعة السيرة / حفظ PDF</button></div>
+  </div>
+  <div class="hero-visual"><div class="orbit"></div><div class="orbit two"></div><div class="core">IT</div><span class="float f1">HTML · CSS · JS</span><span class="float f2">DATABASE</span><span class="float f3">NETWORKS</span><span class="float f4">CYBER SECURITY</span></div>
+ </div>
+</section>
+
+<section class="section container" id="about">
+ <div class="section-head"><span class="eyebrow">01 / التعريف الأكاديمي</span><h2>نبذة أكاديمية</h2><p>تعريف موجز بالاهتمام الدراسي والمجال التقني</p></div>
+ <div class="about-grid">
+  <article class="glass"><h3>بثينه الحاكم</h3><p>طالبة مهتمة بمجال تكنولوجيا المعلومات، وأسعى إلى تنمية المعرفة في أساسيات الحاسوب، وتطوير المواقع، وقواعد البيانات، والشبكات، وأمن المعلومات. أؤمن بأهمية التعلم المستمر والتطبيق العملي للمفاهيم التقنية من خلال الدراسة والمشاريع الجامعية.</p><div class="facts"><div class="fact"><strong>المجال</strong><span>تكنولوجيا المعلومات</span></div><div class="fact"><strong>الاهتمام</strong><span>التقنيات والأنظمة الرقمية</span></div><div class="fact"><strong>الملف</strong><span>سيرة ذاتية أكاديمية</span></div><div class="fact"><strong>اللغات</strong><span>العربية — أضيفي لغاتك الأخرى</span></div></div></article>
+  <article class="glass"><h3>الهدف الأكاديمي والمهني</h3><p>بناء أساس معرفي قوي في علوم الحاسوب وتكنولوجيا المعلومات، وتطوير مهارات عملية في البرمجة وإدارة البيانات والشبكات، والمشاركة في مشاريع تقنية تعالج احتياجات حقيقية وتلتزم بمعايير الجودة والأمان.</p><ul class="list"><li>تعزيز مهارات البرمجة والتفكير المنطقي.</li><li>فهم البنية الأساسية للشبكات والأنظمة.</li><li>التعرف على إدارة قواعد البيانات وتحليلها.</li><li>تطبيق مبادئ الأمن وحماية المعلومات.</li></ul></article>
+ </div>
+</section>
+
+<section class="section soft" id="fields">
+ <div class="container"><div class="section-head"><span class="eyebrow">02 / المعرفة التقنية</span><h2>مجالات تكنولوجيا المعلومات</h2><p>أبرز التخصصات والمفاهيم الأساسية في عالم تقنية المعلومات</p></div>
+ <div class="cards">
+  <article class="card"><div class="ico">🖥</div><h3>الحاسوب ومكوناته</h3><p>المعالج CPU، والذاكرة RAM، ووحدات التخزين، وأجهزة الإدخال والإخراج، وكيف تعمل المكونات المادية مع البرمجيات.</p></article>
+  <article class="card"><div class="ico">🌐</div><h3>الشبكات والإنترنت</h3><p>مفاهيم LAN وWAN، وعناوين IP، والموجّهات والمحولات، وبروتوكولات الاتصال ونقل البيانات.</p></article>
+  <article class="card"><div class="ico">⌨</div><h3>تطوير الويب</h3><p>HTML لبناء هيكل الصفحات، وCSS لتنسيقها، وJavaScript لإضافة التفاعل والوظائف الديناميكية.</p></article>
+  <article class="card"><div class="ico">🗄</div><h3>قواعد البيانات</h3><p>تنظيم البيانات في جداول، وتصميم العلاقات، والاستعلام باستخدام SQL، وإدارة النسخ الاحتياطية.</p></article>
+  <article class="card"><div class="ico">🔐</div><h3>الأمن السيبراني</h3><p>حماية سرية البيانات وسلامتها وتوافرها، وفهم كلمات المرور والتشفير والجدران النارية والثغرات.</p></article>
+  <article class="card"><div class="ico">🤖</div><h3>الذكاء الاصطناعي</h3><p>تعلم الآلة، وتحليل الأنماط، ومعالجة اللغة، وتطبيقات الأنظمة الذكية في معالجة المعلومات.</p></article>
+  <article class="card"><div class="ico">☁</div><h3>الحوسبة السحابية</h3><p>توفير الخوادم والتخزين وقواعد البيانات والخدمات التقنية عبر الإنترنت وفق الحاجة.</p></article>
+  <article class="card"><div class="ico">⚙</div><h3>أنظمة التشغيل</h3><p>إدارة موارد الحاسوب والملفات والذاكرة والعمليات، مثل أنظمة Windows وLinux وغيرها.</p></article>
+  <article class="card"><div class="ico">📊</div><h3>تحليل البيانات</h3><p>جمع البيانات وتنظيفها وتنظيمها وتحليلها وتحويلها إلى نتائج ومؤشرات واضحة.</p></article>
+ </div></div>
+</section>
+
+<section class="section container">
+ <div class="split">
+  <div class="visual-box"><span class="visual-chip vc1">HTML</span><span class="visual-chip vc2">CSS</span><span class="visual-chip vc3">JavaScript</span><span class="big">&lt;/&gt;</span></div>
+  <div><span class="eyebrow">03 / تقنيات تطوير المواقع</span><h2>بناء موقع ويب متكامل</h2><p class="muted">يعتمد تطوير الويب على تكامل ثلاث تقنيات أساسية، لكل واحدة منها دور محدد في إنشاء تجربة استخدام منظمة وتفاعلية.</p><ul class="list"><li><b>HTML:</b> إنشاء هيكل المحتوى والعناوين والأقسام والروابط.</li><li><b>CSS:</b> تحديد الألوان والخطوط والمسافات والتصميم المتجاوب.</li><li><b>JavaScript:</b> تنفيذ التفاعلات والقوائم والتحكم في عناصر الصفحة.</li><li><b>Responsive Design:</b> تكييف الموقع مع الهاتف واللوحي والحاسوب.</li></ul></div>
+ </div>
+</section>
+
+<section class="section soft" id="skills">
+ <div class="container"><div class="section-head"><span class="eyebrow">04 / القدرات التقنية</span><h2>المهارات التقنية</h2><p>نماذج لمهارات يمكن تعديل مستوياتها لتطابق خبرتك الفعلية</p></div>
+ <div class="skills">
+  <div class="skill"><div class="skill-top"><span>HTML</span><span>مستوى قابل للتعديل</span></div><div class="bar"><i style="--level:75%"></i></div></div>
+  <div class="skill"><div class="skill-top"><span>CSS</span><span>مستوى قابل للتعديل</span></div><div class="bar"><i style="--level:65%"></i></div></div>
+  <div class="skill"><div class="skill-top"><span>JavaScript</span><span>مستوى قابل للتعديل</span></div><div class="bar"><i style="--level:45%"></i></div></div>
+  <div class="skill"><div class="skill-top"><span>أساسيات الحاسوب</span><span>مستوى قابل للتعديل</span></div><div class="bar"><i style="--level:80%"></i></div></div>
+  <div class="skill"><div class="skill-top"><span>قواعد البيانات SQL</span><span>مستوى قابل للتعديل</span></div><div class="bar"><i style="--level:45%"></i></div></div>
+  <div class="skill"><div class="skill-top"><span>الشبكات</span><span>مستوى قابل للتعديل</span></div><div class="bar"><i style="--level:50%"></i></div></div>
+ </div>
+ <p class="muted" style="text-align:center;font-size:12px;margin-top:18px">ملاحظة: مستويات الأشرطة أمثلة تصميمية وليست تقييمًا مؤكدًا لمهاراتك. عدّليها حسب مستواك الحقيقي.</p>
+ </div>
+</section>
+
+<section class="section container" id="education">
+ <div class="section-head"><span class="eyebrow">05 / المسار الدراسي</span><h2>المؤهلات والتعليم الجامعي</h2><p>قسم مخصص لإضافة بيانات الجامعة والتخصص والمقررات</p></div>
+ <div class="timeline">
+  <article class="time-item"><div class="time-card"><small>المؤهل الحالي</small><h3 class="placeholder">اسم الجامعة — يُضاف لاحقًا</h3><p>التخصص: تكنولوجيا المعلومات / يُرجى تعديل التخصص وفق القيد الجامعي الفعلي.</p><p>المستوى الدراسي: <span class="placeholder">يُضاف المستوى</span> · سنة الالتحاق: <span class="placeholder">تُضاف السنة</span></p></div></article>
+  <article class="time-item"><div class="time-card"><small>التعليم السابق</small><h3 class="placeholder">اسم المدرسة أو المؤهل السابق</h3><p>سنة التخرج: <span class="placeholder">تُضاف السنة</span> · المعدل: <span class="placeholder">اختياري</span></p></div></article>
+  <article class="time-item"><div class="time-card"><small>المقررات التقنية</small><h3>مقررات ذات صلة بتكنولوجيا المعلومات</h3><p>مبادئ الحاسوب، البرمجة، قواعد البيانات، شبكات الحاسوب، نظم التشغيل، تحليل وتصميم الأنظمة — عدّلي القائمة وفق المقررات التي درستِها فعلًا.</p></div></article>
+ </div>
+</section>
+
+<section class="section soft" id="cv">
+ <div class="container"><div class="section-head"><span class="eyebrow">06 / الملف الشخصي</span><h2>السيرة الذاتية الجامعية</h2><p>نسخة منظمة قابلة للتحديث والطباعة</p></div>
+  <div class="cv-banner"><div><h3>بثينه الحاكم</h3><p>طالبة / مهتمة بتكنولوجيا المعلومات</p></div><span class="tag">Academic CV · IT</span></div>
+  <div class="cv-grid">
+   <article class="cv-item"><h3>البيانات الأساسية</h3><p>الاسم: بثينه الحاكم</p><p>المدينة: <span class="placeholder">أضيفي المدينة</span></p><p>البريد الإلكتروني: <span class="placeholder">أضيفي بريدك الإلكتروني</span></p><p>رقم الهاتف: <span class="placeholder">أضيفي رقم التواصل</span></p></article>
+   <article class="cv-item"><h3>الهدف المهني</h3><p>تطوير المعرفة والمهارات في تكنولوجيا المعلومات، واكتساب خبرة تطبيقية في البرمجة والشبكات وقواعد البيانات، والمساهمة في بناء حلول رقمية مفيدة وآمنة.</p></article>
+   <article class="cv-item"><h3>المؤهل العلمي</h3><p>الجامعة: <span class="placeholder">اسم الجامعة</span></p><p>الكلية: <span class="placeholder">اسم الكلية</span></p><p>التخصص: <span class="placeholder">التخصص الجامعي</span></p><p>المستوى: <span class="placeholder">المستوى الدراسي</span></p></article>
+   <article class="cv-item"><h3>المهارات الشخصية والأكاديمية</h3><p>التعلم الذاتي، البحث الأكاديمي، تنظيم المهام، العمل الجماعي، حل المشكلات، التفكير المنطقي، وإعداد العروض والتقارير التقنية.</p></article>
+   <article class="cv-item"><h3>الدورات والشهادات</h3><p class="placeholder">أضيفي اسم الدورة أو الشهادة، الجهة المقدمة، وتاريخ الحصول عليها. احذفي هذا القسم إن لم توجد شهادات.</p></article>
+   <article class="cv-item"><h3>اللغات</h3><p>العربية: <span class="placeholder">المستوى</span></p><p>الإنجليزية: <span class="placeholder">المستوى</span></p></article>
+  </div>
+ </div>
+</section>
+
+<section class="section container" id="projects">
+ <div class="section-head"><span class="eyebrow">07 / التطبيق العملي</span><h2>المشاريع والإنجازات الجامعية</h2><p>مساحة لعرض الأعمال والمشاريع المرتبطة بتخصص تكنولوجيا المعلومات</p></div>
+ <div class="projects">
+  <article class="project"><h3>موقع تعريفي بتكنولوجيا المعلومات</h3><p>تصميم موقع عربي متجاوب يعرض مجالات تقنية المعلومات ومفاهيمها باستخدام HTML وCSS وJavaScript.</p><span class="project-tag">HTML · CSS · JavaScript</span></article>
+  <article class="project"><h3>مشروع قواعد بيانات</h3><p class="placeholder">أضيفي وصف مشروع قاعدة بيانات نفذتِه، مثل نظام تسجيل أو إدارة معلومات، مع ذكر الأدوات المستخدمة.</p><span class="project-tag">Database · SQL</span></article>
+  <article class="project"><h3>مشروع شبكات</h3><p class="placeholder">أضيفي وصف التدريب أو المشروع العملي المتعلق بتصميم شبكة أو إعداد الأجهزة والبروتوكولات.</p><span class="project-tag">Networking</span></article>
+  <article class="project"><h3>مشروع برمجي جامعي</h3><p class="placeholder">أضيفي اسم المشروع وفكرته ودورك فيه والتقنيات التي استخدمتِها والنتيجة التي حققها.</p><span class="project-tag">Programming</span></article>
+ </div>
+</section>
+
+<section class="section soft" id="contact">
+ <div class="container"><div class="section-head"><span class="eyebrow">08 / التواصل</span><h2>معلومات التواصل</h2><p>استبدلي البيانات التوضيحية بوسائل التواصل التي ترغبين بنشرها</p></div>
+ <div class="contact-grid"><div class="contact"><strong>البريد الإلكتروني</strong><span>أضيفي بريدك الإلكتروني</span></div><div class="contact"><strong>رقم الهاتف</strong><span>أضيفي رقم التواصل</span></div><div class="contact"><strong>الجامعة / القسم</strong><span>أضيفي اسم الجامعة والقسم</span></div></div>
+ </div>
+</section>
+</main>
+<footer><div class="container foot"><span>© <span id="year"></span> بثينه الحاكم — الموقع الأكاديمي لتكنولوجيا المعلومات</span><span>تم تطوير الموقع باستخدام HTML وCSS وJavaScript</span></div></footer>
+<button class="to-top" id="toTop" aria-label="العودة إلى الأعلى">↑</button>
+<script>
+const navBtn=document.getElementById('navBtn');
+const navLinks=document.getElementById('navLinks');
+navBtn.addEventListener('click',()=>{const opened=navLinks.classList.toggle('open');navBtn.setAttribute('aria-expanded',String(opened));navBtn.textContent=opened?'×':'☰';});
+document.querySelectorAll('.navlinks a').forEach(a=>a.addEventListener('click',()=>{navLinks.classList.remove('open');navBtn.setAttribute('aria-expanded','false');navBtn.textContent='☰';}));
+document.getElementById('year').textContent=new Date().getFullYear();
+const toTop=document.getElementById('toTop');
+window.addEventListener('scroll',()=>{toTop.classList.toggle('show',window.scrollY>400);let current='home';document.querySelectorAll('main section[id]').forEach(s=>{if(window.scrollY>=s.offsetTop-140)current=s.id;});document.querySelectorAll('.navlinks a').forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+current));});
+toTop.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+document.getElementById('printBtn').addEventListener('click',()=>window.print());
+</script>
+</body>
+</html>
